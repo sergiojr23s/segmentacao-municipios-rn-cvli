@@ -5,8 +5,11 @@ Agrupamento (K-Means) dos 167 municípios do Rio Grande do Norte a partir dos Cr
 
 **Integrantes:** 
 Carlos Henrique da Silva Guimarães
+
 Enzo Araújo de Souza e Oliveira
+
 Sérgio Soares da Silva Júnior
+
 Vinicius Alexandre Melo
 
 ## Pergunta
