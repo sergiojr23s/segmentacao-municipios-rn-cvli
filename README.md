@@ -4,13 +4,9 @@ Projeto da 3ª unidade de **IMD1151 – Ciência de Dados** (UFRN / Instituto Me
 Agrupamento (K-Means) dos 167 municípios do Rio Grande do Norte a partir dos Crimes Violentos Letais Intencionais (CVLI), 2015–2025.
 
 **Integrantes:** 
-
 Carlos Henrique da Silva Guimarães
-
 Enzo Araújo de Souza e Oliveira
-
 Sérgio Soares da Silva Júnior
-
 Vinicius Alexandre Melo
 
 ## Pergunta
